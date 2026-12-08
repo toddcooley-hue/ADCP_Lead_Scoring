@@ -1,0 +1,20 @@
+# Private institutional information — keep outside repo anyway.
+config.json
+*.csv
+*.tsv
+*.rds
+*.xlsx
+*.xls
+*.parquet
+*.sqlite*
+*.db
+hash_key.txt
+private_data/
+snapshots/
+results/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.Renviron
+.Rproj.user/
